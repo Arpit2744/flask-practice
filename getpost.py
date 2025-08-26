@@ -6,7 +6,7 @@ app = Flask(__name__)
 def welcome():
     return "<html><H1>hello how are u</H1></html>"
 
-@app.route("/index",methods=['GET'])
+@app.route("/index",methods = ['GET'])
 def index():
     return render_template('index.html')
 
